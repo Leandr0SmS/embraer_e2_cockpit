@@ -1,0 +1,378 @@
+[
+  {
+    "question": "Under what atmospheric conditions must ROAAS (Runway Overrun Awareness & Alerting System) be manually inhibited?",
+    "answer": "1. Landing on RWYCC 1 when OAT > 10°C.\n2. Landing on RWYCC 1 when airport pressure altitude > 10,000 ft.\n3. Database runway length is shorter than actual LDA.\n4. Steep approaches on wet smooth/contaminated runways, or glidepaths 4.5° to 5.4°."
+  },
+  {
+    "question": "What the max FL for single bleed/pack operation?",
+    "answer": "FL 310"
+  },
+  {
+    "question": "What model of APU is installed on the aircraft?",
+    "answer": "Pratt & Whitney APS 2600E"
+  },
+  {
+    "question": "What is the maximum landing gear retraction speed (VLO Retraction)?",
+    "answer": "220 KIAS"
+  },
+  {
+    "question": "What is the maximum operating speed (VFE) for Flaps 4 and Flaps 5?",
+    "answer": "180 KIAS"
+  },
+  {
+    "question": "What is the maximum operating speed (VMO) below 8,000 ft?",
+    "answer": "300 KIAS"
+  },
+  {
+    "question": "What is the maximum usable fuel capacity of each wing tank in liters and kilograms?",
+    "answer": "2,730 L | 2,190 kg"
+  },
+  {
+    "question": "What is the maximum usable fuel capacity of the Center Tank in liters and kilograms?",
+    "answer": "11,600 L | 9,310 kg"
+  },
+  {
+    "question": "What is the total usable fuel capacity of the aircraft in kilograms?",
+    "answer": "13,690 kg (17,060 L)"
+  },
+  {
+    "question": "What is the APU Maximum Rotor Speed limit?",
+    "answer": "108%"
+  },
+  {
+    "question": "What are the maximum wind limits for Autoland (CAT III) operations?",
+    "answer": "Headwind: 25 kt | Tailwind: 15 kt | Crosswind: 15 kt"
+  },
+  {
+    "question": "What is the Maximum Ramp Weight (MRW) of the aircraft?",
+    "answer": "62,700 kg"
+  },
+  {
+    "question": "What is the Maximum Takeoff Weight (MTOW) of the aircraft?",
+    "answer": "62,500 kg"
+  },
+  {
+    "question": "What is the Maximum Landing Weight (MLW) limit?",
+    "answer": "54,000 kg"
+  },
+  {
+    "question": "What is the Maximum Zero Fuel Weight (MZFW) limit?",
+    "answer": "51,850 kg"
+  },
+  {
+    "question": "What is the Maximum Operating Ceiling for the aircraft?",
+    "answer": "FL410"
+  },
+  {
+    "question": "What is the allowable pressure altitude envelope for Takeoff, Landing, and Ground Start?",
+    "answer": "-1,870 ft to 14,000 ft pressure altitude"
+  },
+  {
+    "question": "What is the minimum permitted Total Air Temperature (TAT) in flight?",
+    "answer": "-54°C"
+  },
+  {
+    "question": "What is the minimum Static Air Temperature limit at FL410?",
+    "answer": "-70°C"
+  },
+  {
+    "question": "What is the maximum allowed Ground Operating Temperature?",
+    "answer": "54°C / ISA + 39°C"
+  },
+  {
+    "question": "The airplane may not takeoff without a further maintenance inspection after landing below what temperature?",
+    "answer": "The airplane may not takeoff without a further maintenance inspection after landing below -45°C"
+  },
+  {
+    "question": "What is the operational requirement regarding cold soaked fuel frost on the wings prior to takeoff?",
+    "answer": "The wing upper surface must be free of frost or ice."
+  },
+  {
+    "question": "What is the maximum landing gear extension speed (VLO Extension)?",
+    "answer": "250 KIAS"
+  },
+  {
+    "question": "What is the maximum speed with the landing gear extended (VLE)?",
+    "answer": "265 KIAS"
+  },
+  {
+    "question": "What are the maneuvering flight load factor limits with Flaps Up (Clean configuration)?",
+    "answer": "+2.5 g / -1.0 g"
+  },
+  {
+    "question": "What are the maneuvering flight load factor limits with Flaps Down (Flaps 1 through FULL)?",
+    "answer": "+2.0 g / 0.0 g"
+  },
+  {
+    "question": "What is the maneuvering speed (VA) at or below 15,000 ft?",
+    "answer": "265 KIAS"
+  },
+  {
+    "question": "How does maneuvering speed (VA) change between 15,000 ft and FL290?",
+    "answer": "It ranges from 265 KIAS to 320 KIAS."
+  },
+  {
+    "question": "What is the maneuvering speed (VA) above FL290?",
+    "answer": "MMO 0.82 M"
+  },
+  {
+    "question": "What is the maximum altitude permitted for flap extension?",
+    "answer": "20,000 ft"
+  },
+  {
+    "question": "What is the maximum operating speed (VFE) for Flaps 1?",
+    "answer": "230 KIAS"
+  },
+  {
+    "question": "What is the maximum operating speed (VFE) for Flaps 2?",
+    "answer": "215 KIAS"
+  },
+  {
+    "question": "What is the maximum operating speed (VFE) for Flaps 3?",
+    "answer": "200 KIAS"
+  },
+  {
+    "question": "What is the maximum operating speed (VFE) for Flaps Full?",
+    "answer": "165 KIAS"
+  },
+  {
+    "question": "What is the maximum operating speed (VMO) between 10,000 ft and FL290?",
+    "answer": "320 KIAS"
+  },
+  {
+    "question": "What is the maximum operating Mach number (MMO) above FL290?",
+    "answer": "0.82 M"
+  },
+  {
+    "question": "What is the maximum recommended takeoff crosswind for a dry runway (RWYCC 6)?",
+    "answer": "45 kt - Engine limit of 36 kt"
+  },
+  {
+    "question": "What is the maximum recommended takeoff crosswind for RWYCC 5 (Frost, Wet <= 3 mm, Slush/Snow <= 3 mm)?",
+    "answer": "38 kt - Engine limit of 36 kt"
+  },
+  {
+    "question": "What is the maximum recommended takeoff crosswind for RWYCC 4 (Compacted snow with OAT <= -15°C)?",
+    "answer": "30 kt"
+  },
+  {
+    "question": "What is the maximum recommended takeoff crosswind for RWYCC 3 (Slippery wet, Snow > 3 mm, Compacted snow > -15°C)?",
+    "answer": "20 kt"
+  },
+  {
+    "question": "What is the maximum recommended takeoff crosswind for RWYCC 2 (Standing water or Slush > 3 mm)?",
+    "answer": "15 kt"
+  },
+  {
+    "question": "What is the maximum recommended takeoff crosswind for RWYCC 1 (Ice)?",
+    "answer": "10 kt"
+  },
+  {
+    "question": "What is the Maximum Tire Ground Speed limitation?",
+    "answer": "195 kt (225 mph)"
+  },
+  {
+    "question": "What are the allowable runway slope limits?",
+    "answer": "-2.0% to +2.0%"
+  },
+  {
+    "question": "What is the restriction regarding towbarless towing?",
+    "answer": "Prohibited, unless conducted in accordance with AMM procedures."
+  },
+  {
+    "question": "What is the maximum allowable takeoff and landing tailwind component?",
+    "answer": "15 kt"
+  },
+  {
+    "question": "What is the recommended taxi speed when taxiing straight on a dry surface?",
+    "answer": "30 kt"
+  },
+  {
+    "question": "What is the recommended taxi speed when taxiing straight on wet or contaminated surfaces?",
+    "answer": "10 kt"
+  },
+  {
+    "question": "What is the recommended taxi speed for turns on wet or contaminated surfaces?",
+    "answer": "5 kt"
+  },
+  {
+    "question": "What is the maximum steering angle achievable via the rudder pedals?",
+    "answer": "±7°"
+  },
+  {
+    "question": "What is the handwheel steering angle limit at ground speeds under 10 kt?",
+    "answer": "±76°"
+  },
+  {
+    "question": "What is the minimum required runway width for operation?",
+    "answer": "24.63 m"
+  },
+  {
+    "question": "Under what scope of checklists is the Electronic Checklist (ECL) restricted?",
+    "answer": "Restricted to normal checklists only."
+  },
+  {
+    "question": "When must Predictive EGPWS functions be manually inhibited?",
+    "answer": "1. When landing at an airport not in the database.\n2. During QFE operations if GPS data is unavailable or inoperative."
+  },
+  {
+    "question": "What critical operational limitation applies to TCAS Resolution Advisories (RA) regarding ATC altitude?",
+    "answer": "Deviation from ATC altitude is authorized only to the extent necessary to comply with a TCAS RA."
+  },
+  {
+    "question": "What is the maximum permitted fuel imbalance between wing tanks?",
+    "answer": "360 kg"
+  },
+  {
+    "question": "What is the Minimum Fuel Tank Temperature limit?",
+    "answer": "-37°C"
+  },
+  {
+    "question": "What is the required Crossfeed Selector position during takeoff and landing?",
+    "answer": "Must be set to OFF."
+  },
+  {
+    "question": "What is the maximum altitude for APU start and electrical generation?",
+    "answer": "39,000 ft"
+  },
+  {
+    "question": "What is the maximum altitude for APU bleed air extraction?",
+    "answer": "15,000 ft"
+  },
+  {
+    "question": "What is the Maximum Start EGT for the APU?",
+    "answer": "1032°C"
+  },
+  {
+    "question": "What is the APU starter duty cycle sequence at temperatures up to ISA + 35°C?",
+    "answer": "Attempts 1 & 2: 60 seconds OFF between attempts; Attempt 3: 5 minutes OFF."
+  },
+  {
+    "question": "What is the APU starter duty cycle sequence above ISA + 35°C up to ISA + 39°C?",
+    "answer": "Attempt 1: 60 seconds OFF; Attempt 2: 5 minutes OFF."
+  },
+  {
+    "question": "What engines are installed on the aircraft?",
+    "answer": "2× Pratt & Whitney PW1921G"
+  },
+  {
+    "question": "What is the maximum continuous limit for N1 and N2 engine speeds?",
+    "answer": "100%"
+  },
+  {
+    "question": "What is the Maximum ITT limit during Takeoff & Go-Around, and what are its time constraints?",
+    "answer": "1054°C (5 minutes with All Engines Operating / 10 minutes with One Engine Inoperative)."
+  },
+  {
+    "question": "What is the Maximum Continuous ITT limit for the PW1921G engine?",
+    "answer": "1017°C"
+  },
+  {
+    "question": "What is the maximum engine oil pressure under standard operating conditions, and what higher transient is permitted?",
+    "answer": "Maximum: 175 psig (235 psig allowed when oil temperature is < 49°C)."
+  },
+  {
+    "question": "What is the minimum engine oil temperature required for Takeoff?",
+    "answer": "24°C"
+  },
+  {
+    "question": "What condition regarding the EICAS display prohibits takeoff during engine warm-up?",
+    "answer": "Takeoff is prohibited while ENG WARM UP is displayed on EICAS."
+  },
+  {
+    "question": "What are the minimum and the maximum oil temperature?",
+    "answer": "Minimum idle -40°C\nMinimum takeoff 24°C\nMaximum 163°C\nMaximum for 20 minutes 174°C"
+  },
+  {
+    "question": "What are the minimum and maximum oil pressure?",
+    "answer": "Minimum 50 psig.\nMaximum 175 psig.\nWith temperature less than 49°C, maximum oil pressure 235 psig."
+  },
+  {
+    "question": "What is the Maximum Engine Starter Run Time per attempt?",
+    "answer": "4 minutes"
+  },
+  {
+    "question": "What is the required engine starter cool-down time after using a full duty cycle?",
+    "answer": "30 minutes"
+  },
+  {
+    "question": "How many consecutive engine starter attempts are permitted without a cooling period?",
+    "answer": "Maximum of 3 attempts."
+  },
+  {
+    "question": "Within how many seconds after N2 speed starts to increase must positive engine oil pressure be indicated?",
+    "answer": "Within 10 seconds."
+  },
+  {
+    "question": "At what N2 speed must positive N1 rotation speed be indicated during engine start?",
+    "answer": "By the time N2 reaches 45%."
+  },
+  {
+    "question": "What N1 limitation applies when performing a takeoff with a crosswind greater than 30 kt?",
+    "answer": "N1 is limited to 60% while ground speed is less than 20 kt."
+  },
+  {
+    "question": "What N1 limitation applies when performing a takeoff with a tailwind greater than 13 kt?",
+    "answer": "N1 is limited to 60% while ground speed is less than 20 kt."
+  },
+  {
+    "question": "What is the maximum approved crosswind component for takeoff of the engine?",
+    "answer": "36 KT"
+  },
+  {
+    "question": "What is the policy regarding Powerback operations using reverse thrust?",
+    "answer": "Powerback is strictly prohibited."
+  },
+  {
+    "question": "What is the maximum approved crosswind component for landing of the engine?",
+    "answer": "35 KT"
+  },
+  {
+    "question": "When is Reduced Takeoff Thrust (Assumed Temperature) prohibited?",
+    "answer": "Prohibited on wet runways (unless accounted for) and contaminated runways (standing water, slush, snow, ice)."
+  },
+  {
+    "question": "At what airspeed must Thrust Reversers be commanded from MAX REV to MIN REV during landing rollout?",
+    "answer": "At or above 60 KIAS (and stowed before coming to a complete stop)."
+  },
+  {
+    "question": "What is the Maximum Cabin Differential Overpressure limit?",
+    "answer": "8.8 psi"
+  },
+  {
+    "question": "What is the Maximum Cabin Differential Pressure permitted for Takeoff and Landing?",
+    "answer": "0.2 psi"
+  },
+  {
+    "question": "How are icing conditions defined on the ground and in flight?",
+    "answer": "OAT (ground) or TAT (in-flight) <= 10°C with visible moisture (fog <= 1 SM visibility, clouds, rain, snow) or ramp/taxiway contamination."
+  },
+  {
+    "question": "What ground engine run-up requirement applies when operating in OAT <= 3°C with visible moisture?",
+    "answer": "Periodic engine run-ups every <= 30 minutes, with a static run-up required prior to takeoff if ground idle time reaches 30 minutes."
+  },
+  {
+    "question": "What are the maximum airspeed and altitude operating limits for windshield wipers?",
+    "answer": "Max Airspeed: 253 KIAS | Max Altitude: 14,000 ft"
+  },
+  {
+    "question": "What is the Minimum Engagement Height for the Autopilot after takeoff?",
+    "answer": "200 ft AGL"
+  },
+  {
+    "question": "What is the minimum Autopilot use/disengagement height during Cruise and Descent?",
+    "answer": "1,000 ft AGL"
+  },
+  {
+    "question": "What is the minimum Autopilot disengagement height for ILS, GLS, and LPV approaches?",
+    "answer": "80 ft AGL"
+  },
+  {
+    "question": "What flap configuration is required for CAT II and CAT III Autoland approaches?",
+    "answer": "Flaps 5 only"
+  },
+  {
+    "question": "What is the maximum latitude alignment limit for the Inertial Reference System (IRS)?",
+    "answer": "78.25° North and South"
+  }
+]

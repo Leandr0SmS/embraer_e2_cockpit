@@ -1,6 +1,6 @@
 /**
  * Top control bar for Flashcards Study Mode:
- * - Switching between Limitations (62) and Memory Items (15) decks
+ * - Switching between Limitations (94) and Memory Items (15) decks
  * - Visual progress bar and live Mastered / Review counters
  * - Shuffle toggle, Restart, and Exit buttons
  */
@@ -13,7 +13,7 @@ export default function FlashcardDeckBar({
   onRestart,
   onExit,
   currentIndex = 0,
-  deckCounts = { limitations: 109, memory: 15 },
+  deckCounts = { limitations: 94, memory: 15 },
 }) {
   return (
     <header className="flashcard-deck-bar" aria-label="Flashcards Navigation and Controls">
@@ -27,7 +27,7 @@ export default function FlashcardDeckBar({
             className={`flashcard-deck-pill ${activeDeckId === 'limitations' ? 'active' : ''}`}
             onClick={() => onSelectDeck('limitations')}
           >
-            Limitations <span className="deck-count-badge">{deckCounts?.limitations ?? 109}</span>
+            Limitations <span className="deck-count-badge">{deckCounts?.limitations ?? 94}</span>
           </button>
           <button
             type="button"

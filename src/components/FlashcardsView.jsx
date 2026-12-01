@@ -2,7 +2,7 @@ import { useState, useMemo, useEffect, useCallback } from 'react';
 import FlashcardCard from './FlashcardCard';
 import FlashcardDeckBar from './FlashcardDeckBar';
 import FlashcardSummary from './FlashcardSummary';
-import limitationsData from '../data/flashcards-limitations-109.json';
+import limitationsData from '../data/flash-cards-question.json';
 import memoryData from '../data/flashcards-memory.json';
 import { shuffleDeck, calculateDeckStats, filterMissedCards } from '../utils/flashcardEngine';
 

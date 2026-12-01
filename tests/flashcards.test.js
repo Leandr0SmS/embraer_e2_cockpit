@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import memoryCards from '../src/data/flashcards-memory.json';
 import limitationCards from '../src/data/flashcards-limitations.json';
 import limitationCards109 from '../src/data/flashcards-limitations-109.json';
+import flashCardsQuestion from '../src/data/flash-cards-question.json';
 import {
   shuffleDeck,
   calculateSwipeProgress,
@@ -32,6 +33,17 @@ describe('flashcards data integrity', () => {
     expect(val.isValid).toBe(true);
     expect(val.count).toBe(109);
     expect(val.errors).toEqual([]);
+  });
+
+  it('flash-cards-question.json contains valid flashcards without raw LaTeX delimiters', () => {
+    const val = validateDeck(flashCardsQuestion);
+    expect(val.isValid).toBe(true);
+    expect(val.count).toBe(94);
+    expect(val.errors).toEqual([]);
+    for (const card of flashCardsQuestion) {
+      expect(card.question).not.toContain('$');
+      expect(card.answer).not.toContain('$');
+    }
   });
 
   it('validates invalid deck input properly', () => {
