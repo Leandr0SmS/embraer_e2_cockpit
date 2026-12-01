@@ -89,8 +89,8 @@ body {
 }
 
 .clickable .hotspot-rect {
-  fill: rgba(97, 218, 251, 0.02);
-  stroke: rgba(97, 218, 251, 0.35);
+  fill: transparent;
+  stroke: transparent;
   stroke-width: 16px;
   pointer-events: all;
   transition: fill 0.15s ease, stroke 0.15s ease, stroke-width 0.15s ease;
